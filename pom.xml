@@ -91,7 +91,7 @@
                <!-- Github repository -->
                <id>github</id>
                <name>GitHub Packages</name>
-               <url>https://maven.pkg.github.com/Bernardo-MG/spring-jpa-audit</url>
+               <url>https://maven.pkg.github.com/bernardo-mg/spring-jpa-audit</url>
             </repository>
          </distributionManagement>
       </profile>
