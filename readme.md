@@ -1,8 +1,8 @@
 # Spring JPA Audit
 
-Components to add Soring audit to JPA entities.
+Components to add Spring audit to JPA entities.
 
-[![Maven Central](https://img.shields.io/maven-central/v/com.bernardomg.framework.testing/spring-jpa-audit.svg)][maven-repo]
+[![Maven Central](https://img.shields.io/maven-central/v/com.bernardomg.framework/spring-jpa-audit.svg)][maven-repo]
 
 ## Collaborate
 
@@ -23,7 +23,7 @@ If you wish to fork or modify the code, visit the [GitHub project page][scm], wh
 
 The project has been released under the [MIT License][license].
 
-[maven-repo]: https://mvnrepository.com/artifact/com.bernardomg.framework.testing/spring-jpa-audit
+[maven-repo]: https://mvnrepository.com/artifact/com.bernardomg.framework/spring-jpa-audit
 [issues]: https://github.com/bernardo-mg/spring-jpa-audit/issues
 [license]: https://www.opensource.org/licenses/mit-license.php
 [scm]: https://github.com/bernardo-mg/spring-jpa-audit
