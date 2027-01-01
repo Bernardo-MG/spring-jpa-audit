@@ -1,5 +1,5 @@
 
-package com.bernardomg.audit.jpa.model.test.unit.audit;
+package com.bernardomg.audit.jpa.model.test.unit;
 
 import java.time.Instant;
 
@@ -11,7 +11,7 @@ import com.bernardomg.audit.domain.model.AuditDetails;
 import com.bernardomg.audit.domain.model.AuditDetails.AuditUser;
 import com.bernardomg.audit.jpa.model.AuditMetadata;
 import com.bernardomg.audit.jpa.model.AuditMetadataMapper;
-import com.bernardomg.audit.jpa.model.test.fixture.model.UserAuditMetadata;
+import com.bernardomg.audit.jpa.model.test.configuration.model.UserAuditMetadata;
 
 @DisplayName("AuditMetadataMapper - toDomain")
 class TestAuditMetadataMapperToDomain {
@@ -25,7 +25,7 @@ class TestAuditMetadataMapperToDomain {
     private static final AuditUser UPDATER    = new AuditUser("mail@somewhere.com", "username", "name");
 
     @Test
-    @DisplayName("When audit metadata contains timestamps and authors, then all audit details are returned")
+    @DisplayName("When metadata has timestamps and authors are supplied, then all audit details are returned")
     void testToDomain_Complete() {
         final AuditMetadata metadata;
         final AuditDetails  details;

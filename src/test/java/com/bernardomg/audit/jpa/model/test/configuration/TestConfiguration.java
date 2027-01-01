@@ -12,9 +12,9 @@ import org.springframework.data.jpa.repository.config.EnableJpaAuditing;
 import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
 import org.springframework.security.authentication.AuthenticationTrustResolverImpl;
 
-import com.bernardomg.audit.jpa.model.test.fixture.AuditConstants;
-import com.bernardomg.audit.jpa.model.test.fixture.model.AuditedRecordEntity;
-import com.bernardomg.audit.jpa.model.test.fixture.repository.AuditedRecordRepository;
+import com.bernardomg.audit.jpa.model.test.configuration.data.constant.AuditConstants;
+import com.bernardomg.audit.jpa.model.test.configuration.model.AuditedRecordEntity;
+import com.bernardomg.audit.jpa.model.test.configuration.repository.AuditedRecordRepository;
 import com.bernardomg.audit.springframework.SpringSecurityAuditorAware;
 
 @Configuration

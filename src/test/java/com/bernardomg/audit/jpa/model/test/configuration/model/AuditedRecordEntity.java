@@ -1,5 +1,5 @@
 
-package com.bernardomg.audit.jpa.model.test.fixture.model;
+package com.bernardomg.audit.jpa.model.test.configuration.model;
 
 import org.springframework.data.jpa.domain.support.AuditingEntityListener;
 
@@ -21,12 +21,12 @@ public class AuditedRecordEntity {
     private final UserAuditMetadata audit = new UserAuditMetadata();
 
     @Column(name = "description", nullable = false)
-    private String            description;
+    private String                  description;
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "id")
-    private Long              id;
+    private Long                    id;
 
     public UserAuditMetadata getAudit() {
         return audit;

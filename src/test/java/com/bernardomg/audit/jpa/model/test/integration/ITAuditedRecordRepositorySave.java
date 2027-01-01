@@ -14,11 +14,11 @@ import org.springframework.security.core.context.SecurityContextHolder;
 import com.bernardomg.audit.jpa.model.test.configuration.annotation.IntegrationTest;
 import com.bernardomg.audit.jpa.model.test.configuration.data.annotation.AuditUsers;
 import com.bernardomg.audit.jpa.model.test.configuration.data.annotation.ExistingAuditedRecord;
-import com.bernardomg.audit.jpa.model.test.fixture.AuditConstants;
-import com.bernardomg.audit.jpa.model.test.fixture.model.AccountEntity;
-import com.bernardomg.audit.jpa.model.test.fixture.model.AuditedRecordEntity;
-import com.bernardomg.audit.jpa.model.test.fixture.model.UserAuditMetadata;
-import com.bernardomg.audit.jpa.model.test.fixture.repository.AuditedRecordRepository;
+import com.bernardomg.audit.jpa.model.test.configuration.data.constant.AuditConstants;
+import com.bernardomg.audit.jpa.model.test.configuration.model.AccountEntity;
+import com.bernardomg.audit.jpa.model.test.configuration.model.AuditedRecordEntity;
+import com.bernardomg.audit.jpa.model.test.configuration.model.UserAuditMetadata;
+import com.bernardomg.audit.jpa.model.test.configuration.repository.AuditedRecordRepository;
 import com.bernardomg.audit.springframework.AuditablePrincipal;
 
 @IntegrationTest

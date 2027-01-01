@@ -1,5 +1,5 @@
 
-package com.bernardomg.audit.springframework.test.audit;
+package com.bernardomg.audit.springframework.test.unit;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.BDDMockito.given;

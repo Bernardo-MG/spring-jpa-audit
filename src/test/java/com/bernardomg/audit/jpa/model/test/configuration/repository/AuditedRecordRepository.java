@@ -1,5 +1,5 @@
 
-package com.bernardomg.audit.jpa.model.test.fixture.repository;
+package com.bernardomg.audit.jpa.model.test.configuration.repository;
 
 import java.util.Optional;
 
@@ -7,8 +7,8 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 
-import com.bernardomg.audit.jpa.model.test.fixture.model.AuditedRecordEntity;
-import com.bernardomg.audit.jpa.model.test.fixture.model.UserAuditMetadata;
+import com.bernardomg.audit.jpa.model.test.configuration.model.AuditedRecordEntity;
+import com.bernardomg.audit.jpa.model.test.configuration.model.UserAuditMetadata;
 
 public interface AuditedRecordRepository extends JpaRepository<AuditedRecordEntity, Long> {
 

@@ -41,6 +41,10 @@ public abstract class AuditMetadata implements Serializable {
     @LastModifiedBy
     @Column(name = "updated_by")
     private Long              updatedById;
+    
+    public AuditMetadata() {
+        super();
+    }
 
     @Override
     public boolean equals(final Object obj) {

@@ -1,5 +1,5 @@
 
-package com.bernardomg.audit.jpa.model.test.fixture;
+package com.bernardomg.audit.jpa.model.test.configuration.data.constant;
 
 import java.time.Instant;
 

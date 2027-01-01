@@ -1,5 +1,5 @@
 
-package com.bernardomg.audit.jpa.model.test.fixture.model;
+package com.bernardomg.audit.jpa.model.test.configuration.model;
 
 import com.bernardomg.audit.jpa.model.AuditMetadata;
 
