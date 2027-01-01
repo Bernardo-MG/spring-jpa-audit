@@ -11,10 +11,10 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.context.SecurityContextHolder;
 
+import com.bernardomg.audit.jpa.model.test.configuration.annotation.IntegrationTest;
+import com.bernardomg.audit.jpa.model.test.configuration.data.annotation.AuditUsers;
+import com.bernardomg.audit.jpa.model.test.configuration.data.annotation.ExistingAuditedRecord;
 import com.bernardomg.audit.jpa.model.test.fixture.AuditConstants;
-import com.bernardomg.audit.jpa.model.test.fixture.annotation.AuditUsers;
-import com.bernardomg.audit.jpa.model.test.fixture.annotation.ExistingAuditedRecord;
-import com.bernardomg.audit.jpa.model.test.fixture.annotation.IntegrationTest;
 import com.bernardomg.audit.jpa.model.test.fixture.model.AccountEntity;
 import com.bernardomg.audit.jpa.model.test.fixture.model.AuditedRecordEntity;
 import com.bernardomg.audit.jpa.model.test.fixture.model.UserAuditMetadata;
@@ -61,9 +61,8 @@ class ITAuditedRecordRepositorySave {
         saved = repository.save(record);
 
         // THEN
-        audit = repository.findById(saved.getId())
-            .orElseThrow()
-            .getAudit();
+        audit = repository.findAuditById(saved.getId())
+            .orElseThrow();
 
         Assertions.assertThat(audit.getCreatedAt())
             .as("The original inherited creation timestamp is retained")
@@ -89,9 +88,8 @@ class ITAuditedRecordRepositorySave {
         saved = repository.save(record);
 
         // THEN
-        audit = repository.findById(saved.getId())
-            .orElseThrow()
-            .getAudit();
+        audit = repository.findAuditById(saved.getId())
+            .orElseThrow();
 
         Assertions.assertThat(audit.getCreatedBy())
             .as("The original creator is readable after the update")
@@ -118,9 +116,8 @@ class ITAuditedRecordRepositorySave {
         saved = repository.save(record);
 
         // THEN
-        audit = repository.findById(saved.getId())
-            .orElseThrow()
-            .getAudit();
+        audit = repository.findAuditById(saved.getId())
+            .orElseThrow();
 
         Assertions.assertThat(audit.getCreatedById())
             .as("The original creator identifier is retained")
@@ -146,9 +143,8 @@ class ITAuditedRecordRepositorySave {
         saved = repository.save(record);
 
         // THEN
-        audit = repository.findById(saved.getId())
-            .orElseThrow()
-            .getAudit();
+        audit = repository.findAuditById(saved.getId())
+            .orElseThrow();
 
         Assertions.assertThat(audit.getUpdatedAt())
             .as("The inherited update timestamp is persisted")
@@ -174,9 +170,8 @@ class ITAuditedRecordRepositorySave {
         saved = repository.save(record);
 
         // THEN
-        audit = repository.findById(saved.getId())
-            .orElseThrow()
-            .getAudit();
+        audit = repository.findAuditById(saved.getId())
+            .orElseThrow();
 
         Assertions.assertThat(audit.getUpdatedBy())
             .as("The updater is obtained from the application-specific account table")
@@ -203,9 +198,8 @@ class ITAuditedRecordRepositorySave {
         saved = repository.save(record);
 
         // THEN
-        audit = repository.findById(saved.getId())
-            .orElseThrow()
-            .getAudit();
+        audit = repository.findAuditById(saved.getId())
+            .orElseThrow();
 
         Assertions.assertThat(audit.getUpdatedById())
             .as("The inherited updater identifier is persisted")
@@ -230,9 +224,8 @@ class ITAuditedRecordRepositorySave {
         saved = repository.save(record);
 
         // THEN
-        audit = repository.findById(saved.getId())
-            .orElseThrow()
-            .getAudit();
+        audit = repository.findAuditById(saved.getId())
+            .orElseThrow();
 
         Assertions.assertThat(audit.getCreatedAt())
             .as("Creation timestamps do not require authentication")
@@ -257,9 +250,8 @@ class ITAuditedRecordRepositorySave {
         saved = repository.save(record);
 
         // THEN
-        audit = repository.findById(saved.getId())
-            .orElseThrow()
-            .getAudit();
+        audit = repository.findAuditById(saved.getId())
+            .orElseThrow();
 
         Assertions.assertThat(audit.getCreatedById())
             .as("No creator identifier is stored without authentication")
@@ -284,9 +276,8 @@ class ITAuditedRecordRepositorySave {
         saved = repository.save(record);
 
         // THEN
-        audit = repository.findById(saved.getId())
-            .orElseThrow()
-            .getAudit();
+        audit = repository.findAuditById(saved.getId())
+            .orElseThrow();
 
         Assertions.assertThat(audit.getCreatedAt())
             .as("The inherited creation timestamp is persisted")
@@ -311,9 +302,8 @@ class ITAuditedRecordRepositorySave {
         saved = repository.save(record);
 
         // THEN
-        audit = repository.findById(saved.getId())
-            .orElseThrow()
-            .getAudit();
+        audit = repository.findAuditById(saved.getId())
+            .orElseThrow();
 
         Assertions.assertThat(audit.getCreatedBy())
             .as("The creator is obtained from the application-specific account table")
@@ -339,9 +329,8 @@ class ITAuditedRecordRepositorySave {
         saved = repository.save(record);
 
         // THEN
-        audit = repository.findById(saved.getId())
-            .orElseThrow()
-            .getAudit();
+        audit = repository.findAuditById(saved.getId())
+            .orElseThrow();
 
         Assertions.assertThat(audit.getCreatedById())
             .as("The inherited creator identifier is persisted")
@@ -366,9 +355,8 @@ class ITAuditedRecordRepositorySave {
         saved = repository.save(record);
 
         // THEN
-        audit = repository.findById(saved.getId())
-            .orElseThrow()
-            .getAudit();
+        audit = repository.findAuditById(saved.getId())
+            .orElseThrow();
 
         Assertions.assertThat(audit.getUpdatedAt())
             .as("The update timestamp is not set on creation")
@@ -393,9 +381,8 @@ class ITAuditedRecordRepositorySave {
         saved = repository.save(record);
 
         // THEN
-        audit = repository.findById(saved.getId())
-            .orElseThrow()
-            .getAudit();
+        audit = repository.findAuditById(saved.getId())
+            .orElseThrow();
 
         Assertions.assertThat(audit.getUpdatedById())
             .as("The updater identifier is not set on creation")

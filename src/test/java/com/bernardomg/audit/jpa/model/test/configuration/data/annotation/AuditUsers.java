@@ -1,17 +1,20 @@
 
-package com.bernardomg.audit.jpa.model.test.fixture.annotation;
+package com.bernardomg.audit.jpa.model.test.configuration.data.annotation;
 
+import java.lang.annotation.Documented;
 import java.lang.annotation.ElementType;
+import java.lang.annotation.Inherited;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 
 import org.springframework.test.context.jdbc.Sql;
 
-@Target(ElementType.METHOD)
+@Sql({ "/db/queries/audit/users.sql" })
+@Target({ ElementType.TYPE, ElementType.METHOD })
 @Retention(RetentionPolicy.RUNTIME)
-@Sql(scripts = { "/db/queries/audit/reset.sql", "/db/queries/audit/users.sql" })
-@Sql(scripts = "/db/queries/audit/reset.sql", executionPhase = Sql.ExecutionPhase.AFTER_TEST_METHOD)
+@Documented
+@Inherited
 public @interface AuditUsers {
 
 }

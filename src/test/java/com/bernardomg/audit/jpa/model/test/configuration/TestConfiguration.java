@@ -1,11 +1,11 @@
 
-package com.bernardomg.audit.jpa.model.test.fixture.configuration;
+package com.bernardomg.audit.jpa.model.test.configuration;
 
 import java.util.Optional;
 
-import org.springframework.boot.SpringBootConfiguration;
 import org.springframework.boot.autoconfigure.domain.EntityScan;
 import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
 import org.springframework.data.auditing.DateTimeProvider;
 import org.springframework.data.domain.AuditorAware;
 import org.springframework.data.jpa.repository.config.EnableJpaAuditing;
@@ -17,12 +17,12 @@ import com.bernardomg.audit.jpa.model.test.fixture.model.AuditedRecordEntity;
 import com.bernardomg.audit.jpa.model.test.fixture.repository.AuditedRecordRepository;
 import com.bernardomg.audit.springframework.SpringSecurityAuditorAware;
 
-@SpringBootConfiguration
+@Configuration
 @EntityScan(basePackageClasses = AuditedRecordEntity.class)
 @EnableJpaRepositories(basePackageClasses = AuditedRecordRepository.class)
 @EnableJpaAuditing(auditorAwareRef = "auditorAware", dateTimeProviderRef = "auditDateTimeProvider",
         modifyOnCreate = false)
-public class AuditTestConfiguration {
+public class TestConfiguration {
 
     @Bean("auditDateTimeProvider")
     public DateTimeProvider getAuditDateTimeProvider() {
