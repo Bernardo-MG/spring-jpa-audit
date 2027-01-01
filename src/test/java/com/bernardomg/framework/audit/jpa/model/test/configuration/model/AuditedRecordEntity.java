@@ -18,15 +18,19 @@ import jakarta.persistence.Table;
 public class AuditedRecordEntity {
 
     @Embedded
-    private final UserAuditMetadata audit = new UserAuditMetadata();
+    private UserAuditMetadata audit = new UserAuditMetadata();
 
     @Column(name = "description", nullable = false)
-    private String                  description;
+    private String            description;
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "id")
-    private Long                    id;
+    private Long              id;
+
+    public AuditedRecordEntity() {
+        super();
+    }
 
     public UserAuditMetadata getAudit() {
         return audit;
@@ -40,8 +44,16 @@ public class AuditedRecordEntity {
         return id;
     }
 
+    public void setAudit(final UserAuditMetadata audit) {
+        this.audit = audit;
+    }
+
     public void setDescription(final String description) {
         this.description = description;
+    }
+
+    public void setId(final Long id) {
+        this.id = id;
     }
 
 }
