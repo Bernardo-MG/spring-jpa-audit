@@ -1,6 +1,6 @@
 # Spring JPA Audit
 
-Components to add Soring audit to JPA entities.
+Components to add Spring audit to JPA entities.
 
 [![Maven Central](https://img.shields.io/maven-central/v/com.bernardomg.framework/spring-jpa-audit.svg)][maven-repo]
 
