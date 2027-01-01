@@ -173,6 +173,8 @@
       <!-- ============================================== -->
       <!-- =========== DEPENDENCIES VERSIONS ============ -->
       <!-- ============================================== -->
+      <archunit.version>1.4.1</archunit.version>
+      <bernardomg.framework.test.arch.version>1.0.11</bernardomg.framework.test.arch.version>
       <junit.jupiter.version>6.0.3</junit.jupiter.version>
       <spring.boot.version>3.5.16</spring.boot.version>
       <!-- ============================================== -->
@@ -295,6 +297,34 @@
          <!-- AssertJ -->
          <groupId>org.assertj</groupId>
          <artifactId>assertj-core</artifactId>
+         <scope>test</scope>
+      </dependency>
+      <dependency>
+         <!-- ArchUnit -->
+         <groupId>com.tngtech.archunit</groupId>
+         <artifactId>archunit</artifactId>
+         <version>${archunit.version}</version>
+         <scope>test</scope>
+      </dependency>
+      <dependency>
+         <!-- ArchUnit JUnit 5 -->
+         <groupId>com.tngtech.archunit</groupId>
+         <artifactId>archunit-junit5</artifactId>
+         <version>${archunit.version}</version>
+         <scope>test</scope>
+      </dependency>
+      <dependency>
+         <!-- ArchUnit JUnit 5 API -->
+         <groupId>com.tngtech.archunit</groupId>
+         <artifactId>archunit-junit5-api</artifactId>
+         <version>${archunit.version}</version>
+         <scope>test</scope>
+      </dependency>
+      <dependency>
+         <!-- Architecture Tests -->
+         <groupId>com.bernardomg.framework.testing</groupId>
+         <artifactId>architecture-tests</artifactId>
+         <version>${bernardomg.framework.test.arch.version}</version>
          <scope>test</scope>
       </dependency>
    </dependencies>
