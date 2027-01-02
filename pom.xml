@@ -174,7 +174,7 @@
       <!-- =========== DEPENDENCIES VERSIONS ============ -->
       <!-- ============================================== -->
       <archunit.version>1.4.1</archunit.version>
-      <bernardomg.framework.test.arch.version>1.0.11</bernardomg.framework.test.arch.version>
+      <bernardomg.framework.test.arch.version>1.0.12</bernardomg.framework.test.arch.version>
       <junit.jupiter.version>6.0.3</junit.jupiter.version>
       <spring.boot.version>3.5.16</spring.boot.version>
       <!-- ============================================== -->
